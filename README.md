@@ -25,10 +25,6 @@ The repository provides tabular results, selected molecular structures, figure s
 
 ## Main-text figures
 
-### Figure 1
-
-![Figure 1](figures/manuscript/figure_1.png)
-
 ### Figure 2
 
 ![Figure 2](figures/manuscript/figure_2.png)
