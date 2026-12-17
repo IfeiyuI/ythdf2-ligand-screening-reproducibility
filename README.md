@@ -23,12 +23,47 @@ The repository provides tabular results, selected molecular structures, figure s
 | `docs/data_dictionary.md` | Data groups, identifiers, units, and interpretation notes |
 | `environment/README.md` | Software versions and environment notes |
 
-## Figures
+## Main-text figures
 
-![Main-text figure 5](figures/manuscript/figure_5.png)
+### Figure 1
 
-Figure images are included for convenient viewing. Numeric panels should be interpreted from the tabular source data and figure captions in the supporting information.
+![Figure 1](figures/manuscript/figure_1.png)
 
+### Figure 2
+
+![Figure 2](figures/manuscript/figure_2.png)
+
+### Figure 3
+
+![Figure 3](figures/manuscript/figure_3.png)
+
+### Figure 4
+
+![Figure 4](figures/manuscript/figure_4.png)
+
+### Figure 5
+
+![Figure 5](figures/manuscript/figure_5.png)
+
+[Main-text figure contact sheet](figures/manuscript/contact_sheet.png)
+
+## Supplementary figures
+
+Supplementary Figures S1–S11 are included individually in [`figures/supplementary/`](figures/supplementary/). [View the supplementary contact sheet](figures/supplementary/contact_sheet.png).
+
+| Figure | Image |
+| --- | --- |
+| S1 | [figure_1.png](figures/supplementary/figure_1.png) |
+| S2 | [figure_2.png](figures/supplementary/figure_2.png) |
+| S3 | [figure_3.png](figures/supplementary/figure_3.png) |
+| S4 | [figure_4.png](figures/supplementary/figure_4.png) |
+| S5 | [figure_5.png](figures/supplementary/figure_5.png) |
+| S6 | [figure_6.png](figures/supplementary/figure_6.png) |
+| S7 | [figure_7.png](figures/supplementary/figure_7.png) |
+| S8 | [figure_8.png](figures/supplementary/figure_8.png) |
+| S9 | [figure_9.png](figures/supplementary/figure_9.png) |
+| S10 | [figure_10.png](figures/supplementary/figure_10.png) |
+| S11 | [figure_11.png](figures/supplementary/figure_11.png) |
 ## Source-data guide
 
 Start with [data/source_data/README.md](data/source_data/README.md) for the figure-to-file map and notes on archived inputs. Key study tables include Parents.tsv, Pairs.tsv, Screening.tsv, Structural_breakdown.tsv, ABFE.tsv, and RBFE.tsv. Additional files are grouped under Library/, Model/, Screening/, GNINA/, MD/, PCA_FEL/, Free_energy/, Identity/, and Properties/.
@@ -58,4 +93,4 @@ Please cite the associated article and the specific data files used. A DOI and a
 ## License
 
 No license has been assigned in this release. Please contact the corresponding author for reuse permissions.
-
+`n

@@ -5,7 +5,7 @@ os.environ['OPENBLAS_NUM_THREADS']='2'
 import numpy as np,pandas as pd
 from sklearn.ensemble import ExtraTreesRegressor,RandomForestRegressor,HistGradientBoostingRegressor
 from scipy.stats import spearmanr
-sys.path.insert(0,str(next(p for p in Path('99_tmp').glob('r15_rdkit*') if (p/'rdkit/Chem').is_dir()).resolve()))
+# Install RDKit in the Python environment before running this archived training workflow.
 from rdkit import Chem
 from rdkit.Chem import rdFingerprintGenerator as fg
 p=Path('<local-source-path>');out=Path(__file__).parent
@@ -24,4 +24,4 @@ for (seed,scheme),sub in manifest[manifest.scheme.isin(['R','S'])].groupby(['spl
  for name,model in [('Extra trees',ExtraTreesRegressor(n_estimators=100,max_features=.1,min_samples_leaf=2,n_jobs=6,random_state=seed)),('Random forest',RandomForestRegressor(n_estimators=100,max_features=.1,min_samples_leaf=2,n_jobs=6,random_state=seed)),('Gradient boosting',HistGradientBoostingRegressor(max_iter=150,early_stopping=False,random_state=seed))]:
   start=time.time();model.fit(x[fit],y);t[name]=model.predict(x[test]);print(seed,scheme,name,round(time.time()-start,1),flush=True)
  t.to_csv(out/f'{seed}_{scheme}.tsv.gz',sep='\t');
-
+`n
