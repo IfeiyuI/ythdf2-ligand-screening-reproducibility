@@ -1,0 +1,87 @@
+{
+  "source": "02_3d_ready/druglike_3d_ready_manifest.tsv.gz",
+  "formal_archives": 117,
+  "readable_manifests": 117,
+  "ready_records": 493247847,
+  "tier_ready_records": {
+    "All": 493247847,
+    "Core": 374379374,
+    "Rescue": 118868473
+  },
+  "archive_status_counts": {
+    "READ": 117
+  },
+  "report_status_counts": {
+    "OK": 116,
+    "FAIL": 1
+  },
+  "reconciliation_counts": {
+    "MATCH": 116,
+    "MISMATCH": 1
+  },
+  "reconciliation_mismatches": [
+    {
+      "region": "hd",
+      "stem": "H20P010",
+      "archive_name": "rdkit_prod_v7p4_folder1_H20P010_20260703_214940.tar.gz",
+      "archive_version": "v7p4",
+      "size_bytes": 479453553,
+      "status": "READ",
+      "detail": "",
+      "scaffold_present": 670167,
+      "state_id_present": 670167,
+      "zinc_id_present": 670167,
+      "state_id_equals_zinc_id": 670167,
+      "source_line_present": 670167,
+      "source_line_min": 1,
+      "source_line_max": 899140,
+      "ready_rows": 670167,
+      "report_status": "FAIL",
+      "sources_found": "Core, Rescue, ready, report",
+      "core_smi_lines": 8235,
+      "core_sdf_records": 7998,
+      "core_failed_records": 237,
+      "core_manifest_records": null,
+      "core_sdf_plus_failed": null,
+      "core_ready_rows": 8235,
+      "core_failure_list_rows": 237,
+      "rescue_smi_lines": 661932,
+      "rescue_sdf_records": 641126,
+      "rescue_failed_records": 20812,
+      "rescue_manifest_records": null,
+      "rescue_sdf_plus_failed": null,
+      "rescue_ready_rows": 661932,
+      "rescue_failure_list_rows": 20806,
+      "reconciliation": "MISMATCH"
+    }
+  ],
+  "distinct_value_estimates": null,
+  "distinct_value_estimate_method": "Not calculated; raw scaffold/state_id/zinc_id fields are preserved in the ready manifests.",
+  "report_totals": {
+    "Core": {
+      "smi_lines": 374379374,
+      "sdf_records": 361229788,
+      "failed_records": 13149586,
+      "manifest_records": 361215992,
+      "sdf_plus_failed": 374365174,
+      "failure_list_rows": 13149586
+    },
+    "Rescue": {
+      "smi_lines": 118868473,
+      "sdf_records": 114313931,
+      "failed_records": 4554548,
+      "manifest_records": 113089717,
+      "sdf_plus_failed": 117604507,
+      "failure_list_rows": 4554542
+    }
+  },
+  "missing_formal_archive_directories": [
+    {
+      "region": "hd",
+      "stem": "H22P060",
+      "status": "MISSING_FORMAL_ARCHIVE",
+      "detail": ".rdkit_prod_v7p4_recompute_H22P060_H22P060_20260711_103837.tar.gz.tmp.71774"
+    }
+  ],
+  "archive_errors": []
+}

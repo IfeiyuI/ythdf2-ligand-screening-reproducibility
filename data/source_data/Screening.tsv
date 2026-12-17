@@ -1,0 +1,43 @@
+analysis	stage	count	unit	criterion_or_scope
+Candidate selection	Library	493247847	preparation records	117 readable ZINC22 archives
+Candidate selection	Initial sample	100000	entries	10 shards, 80000 Core and 20000 Rescue
+Candidate selection	Initial scores	99881	entries	Successful initial docking
+Candidate selection	Round 1 submitted	199936	entries	Planned 80000 best, 60000 uncertain, 40000 coverage, 20000 random
+Candidate selection	Round 1 scored	199658	entries	Successful first model-guided batch
+Candidate selection	Round 3 submitted	200000	entries	80000 best, 60000 lower confidence bound, 40000 boundary, 20000 random
+Candidate selection	Round 3 scored	198908	entries	Successful second model-guided batch
+Candidate selection	Three docking batches	498447	successful scores	Sum before aggregation by state ID
+Candidate selection	Score-qualified	63206	states	Median score per state ID <= -9.5 kcal/mol across three docking batches
+Candidate selection	Core panel	22555	parents	Exclude 9 designated high-risk alerts, then score <= -10 OR (score <= -9.7 AND efficiency >= 0.45)
+Candidate selection	Additional scaffold coverage	2085	parents	Same alert rule, previously uncovered scaffolds, score <= -9.6 AND efficiency >= 0.45
+Candidate selection	Parent panel	24640	parents	Core panel plus additional scaffold coverage
+Candidate selection	Pair-eligible	24617	parents	Exclude 23 prior entries and apply property bounds
+Candidate selection	Parents with a match	5406	parents	At least one pair passing all four matching criteria
+Candidate selection	Scaffold matching	4054	pairs	5406 parents, nonempty identical scaffold, Tanimoto >= 0.65, heavy atom difference <= 3, smaller MCS coverage >= 0.8
+Retrospective ring analysis	1 fused_5_6	5949	parents	Aromatic fused five- and six-membered rings
+Retrospective ring analysis	1 fused_5_6	1129	pairs	Aromatic fused five- and six-membered rings
+Retrospective ring analysis	2 at_least_3_N	3233	parents	At least three ring nitrogens
+Retrospective ring analysis	2 at_least_3_N	431	pairs	At least three ring nitrogens
+Retrospective ring analysis	3 C5N4	883	parents	Five carbons and four nitrogens
+Retrospective ring analysis	3 C5N4	133	pairs	Five carbons and four nitrogens
+Retrospective ring analysis	4 two_N_each	320	parents	Two nonjunction N atoms in each ring
+Retrospective ring analysis	4 two_N_each	36	pairs	Two nonjunction N atoms in each ring
+Retrospective ring analysis	5 NN_and_NCN	176	parents	Adjacent N in the five-membered ring and N-C-N in the six-membered ring
+Retrospective ring analysis	5 NN_and_NCN	23	pairs	Adjacent N in the five-membered ring and N-C-N in the six-membered ring
+Retrospective ring analysis	6 exact_motif	54	parents	Exact ring orientation and N-H site, using the archived I82 motif assignment
+Retrospective ring analysis	6 exact_motif	7	pairs	Exact ring orientation and N-H site, using the archived I82 motif assignment
+Candidate selection	Substructure filter	7	pairs	Exact nine-heavy-atom fused ring system of 7YXE ligand I82 in both partners. See Pair_screen.tsv
+Candidate selection	Distinct compounds	13	parents	Seven primary candidates and six additional controls. DQ-H appears in two pairs.
+Pose evaluation	RNA-derived receptors	117	searches	13 parents x 3 paralogs x 3 seeds, 2269 poses
+Historical evaluation	Output identity sensitivity	108	searches	12 parents x 3 paralogs x 3 seeds, 2094 poses, 61 changes of top pose
+Separate analysis	Replay	90145	fingerprint representatives	Separate fixed-pool benchmark
+Separate analysis	Separate multistate evaluation	4172	parents	Median across best state scores <= -10 kcal/mol, Fig. S4 only
+Separate count	Ring motif among eligible parents	54	parents	Of 24,617 eligible parents, 54 contain the motif. Of these, 13 have a matching partner with the motif.
+Alternative grouping by scaffold	Ring motif	54	parents	Parent-level count among 24,617 eligible compounds. The screen tested 4,054 matched pairs for the motif in both partners.
+Alternative grouping by scaffold	Singleton scaffolds	34	parents	No second compound on the same scaffold among the 54. See Motif_parents.tsv.
+Alternative grouping by scaffold	Non-singleton scaffolds	20	parents	Seven scaffolds with two members and two scaffolds with three members.
+Alternative grouping by scaffold	Within-scaffold combinations	13	possible pairs	7 x 1 + 2 x 3. See Within_scaffold_pairs.tsv.
+Alternative grouping by scaffold	Intersection with matched pairs	7	retained pairs	13 distinct parents. DQ-H participates twice.
+Updated pose evaluation	Ind-Ac rescore	175	poses	Neutral indoline template, GNINA fixed-coordinate scoring across the three RNA-derived receptors
+Updated pose evaluation	Rank-1 replacements	61	searches	117 searches and 2269 poses across 13 parents and 3 receptors
+

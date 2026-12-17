@@ -1,0 +1,11 @@
+run_id	pair	key_type	overlap_n	scope	status	evidence
+M0_vs_initial_pool	train_vs_round1	exact_input_fp	64	199,658 round-1 successes vs 90,145 initial FPs	RESOLVED	FIRST_ROUND_64_OVERLAP.tsv
+M0_vs_R1_random	random_control_vs_train	exact_input_fp	2	19,834 random-control objects	2/19834 = 0.010%	same table, in_random_control=YES
+model-workflow_R	train_vs_test	state_id	0	scheme R, all seeds	PASS	SPLIT_AUDIT.tsv
+model-workflow_R	train_vs_test	parent	0	scheme R	PASS	SPLIT_AUDIT.tsv
+model-workflow_R	train_vs_test	exact_input_fp	0	scheme R	PASS	SPLIT_AUDIT.tsv
+model-workflow_R	train_vs_test	murcko	2818	distinct scaffolds shared, allowed by scheme definition	EXPECTED_BY_DESIGN	SPLIT_AUDIT.tsv
+model-workflow_S	train_vs_test	murcko	0	scheme S after purge	PASS	SPLIT_AUDIT.tsv
+R3_selection	excluded_prior_fp	exact_input_fp	288747_declared	round-3 blacklist vs prior FPs	COUNT_ONLY_NOT_SET_VERIFIED	round3_final_summary.json; per-object blacklist not recovered
+
+

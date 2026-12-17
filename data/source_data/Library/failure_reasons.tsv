@@ -1,0 +1,20 @@
+tier	reason	records
+Core	Cannot set unknown attribute 'maxAttempts'	13142921
+Core	"Pre-condition Violation | 	bad params pointer | 	Violation occurred on line 79 in file Code/ForceField/UFF/AngleBend.cpp | 	Failed Expression: at2Params | 	RDKIT: 2026.03.3 | 	BOOST:  | "	4201
+Core	"Pre-condition Violation
+	bad params pointer
+	Violation occurred on line 79 in file Code/ForceField/UFF/AngleBend.cpp
+	Failed Expression: at2Params
+	RDKIT: 2026.03.3
+	BOOST: 
+"	2464
+Rescue	Cannot set unknown attribute 'maxAttempts'	4542686
+Rescue	"Pre-condition Violation | 	bad params pointer | 	Violation occurred on line 79 in file Code/ForceField/UFF/AngleBend.cpp | 	Failed Expression: at2Params | 	RDKIT: 2026.03.3 | 	BOOST:  | "	7031
+Rescue	"Pre-condition Violation
+	bad params pointer
+	Violation occurred on line 79 in file Code/ForceField/UFF/AngleBend.cpp
+	Failed Expression: at2Params
+	RDKIT: 2026.03.3
+	BOOST: 
+"	4825
+

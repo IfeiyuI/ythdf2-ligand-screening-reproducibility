@@ -1,0 +1,15 @@
+parent	name	input_smiles	input_formula	output_smiles	output_count	identical
+RA06044	Ind-Ac	CC(=O)N1CCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	C15H13N5O2	CC(=O)n1ccc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	175	False
+RA07170	DQ-H	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4)ncnc12	C15H14N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4)ncnc12	178	True
+RA03276	IQ7-Me	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)N(C)CC4)ncnc12	C16H16N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)N(C)CC4)ncnc12	172	True
+RA14948	IQ6-Me	Cc1[nH]nc2c(Nc3ccc4c(c3)CCN(C)C4=O)ncnc12	C16H16N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)CCN(C)C4=O)ncnc12	172	True
+RA05641	THIQ-Me	Cc1[nH]nc2c(Nc3ccc4c(c3)CN(C)CC4)ncnc12	C16H18N6	Cc1[nH]nc2c(Nc3ccc4c(c3)CN(C)CC4)ncnc12	173	True
+RA03386	DQ-Me	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4C)ncnc12	C16H16N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4C)ncnc12	172	True
+RA06045	BOx-Me	CN1CCOCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	C15H15N5O2	CN1CCOCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	176	True
+RA16320	Ind-Me	CN1CCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	C14H13N5O	CN1CCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	174	True
+RA19149	THIQ-H	Cc1[nH]nc2c(Nc3ccc4c(c3)CNCC4)ncnc12	C15H16N6	Cc1[nH]nc2c(Nc3ccc4c(c3)CNCC4)ncnc12	176	True
+RA11538	DQ-F	Cc1[nH]nc2c(Nc3cc(F)c4c(c3)CCC(=O)N4)ncnc12	C15H13FN6O	Cc1[nH]nc2c(Nc3cc(F)c4c(c3)CCC(=O)N4)ncnc12	175	True
+RA06177	IQ7-H	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)NCC4)ncnc12	C15H14N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)NCC4)ncnc12	178	True
+RA17180	IQ6-H	Cc1[nH]nc2c(Nc3ccc4c(c3)CCNC4=O)ncnc12	C15H14N6O	Cc1[nH]nc2c(Nc3ccc4c(c3)CCNC4=O)ncnc12	175	True
+RA08776	BOx-H	O=c1[nH]cnc2c(-c3ccc4c(c3)COCCN4)[nH]nc12	C14H13N5O2	O=c1[nH]cnc2c(-c3ccc4c(c3)COCCN4)[nH]nc12	173	True
+

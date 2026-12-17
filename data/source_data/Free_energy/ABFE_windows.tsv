@@ -1,0 +1,116 @@
+leg	state	source	ns	samples	self_error_kJ_mol	gpu	job	path	ess
+water	0	verified_prior	1.0	2001				<archived-run-path>	1336.3127624622855
+water	1	verified_prior	1.0	2001				<archived-run-path>	1252.128321803123
+water	2	verified_prior	1.0	2001				<archived-run-path>	1566.2218437829442
+water	3	verified_prior	1.0	2001				<archived-run-path>	1601.0144496576274
+water	4	verified_prior	1.0	2001				<archived-run-path>	1827.0919275887381
+water	5	verified_prior	1.0	2001				<archived-run-path>	1551.9478361590125
+water	6	verified_prior	1.0	2001				<archived-run-path>	1715.088002155892
+water	7	verified_prior	1.0	2001				<archived-run-path>	1723.150691927014
+water	8	verified_prior	1.0	2001				<archived-run-path>	1800.8753131532662
+water	9	verified_prior	1.0	2001				<archived-run-path>	1674.8434212752807
+water	10	verified_prior	1.0	2001				<archived-run-path>	1920.6716832669683
+water	11	verified_prior	1.0	2001				<archived-run-path>	2001.0
+water	12	verified_prior	1.0	2001				<archived-run-path>	1649.7368170986686
+water	13	verified_prior	1.0	2001				<archived-run-path>	1660.9585239582561
+water	14	verified_prior	1.0	2001				<archived-run-path>	1640.0555214955234
+water	15	verified_prior	1.0	2001				<archived-run-path>	1360.9158962363624
+water	16	verified_prior	1.0	2001				<archived-run-path>	1529.2155104366122
+water	17	verified_prior	1.0	2001				<archived-run-path>	853.8105639690897
+water	18	verified_prior	1.0	2001				<archived-run-path>	544.6552265795656
+water	19	verified_prior	1.0	2001				<archived-run-path>	652.9807367588517
+water	20	verified_prior	1.0	2001				<archived-run-path>	1174.4739372082618
+DF1_attach	0	verified_prior	1.0	2001				<archived-run-path>	211.82293771315025
+DF1_attach	1	verified_prior	1.0	2001				<archived-run-path>	231.82077395159325
+DF1_attach	2	verified_prior	1.0	2001				<archived-run-path>	71.01618058130873
+DF1_attach	3	verified_prior	1.0	2001				<archived-run-path>	360.86513729948564
+DF1_attach	4	verified_prior	1.0	2001				<archived-run-path>	1022.8194138135286
+DF1_attach	5	verified_prior	1.0	2001				<archived-run-path>	243.35218192895604
+DF1_attach	6	verified_prior	1.0	2001				<archived-run-path>	158.6768677548279
+DF1_attach	7	verified_prior	1.0	2001				<archived-run-path>	212.12749736492293
+DF1_attach	8	verified_prior	1.0	2001				<archived-run-path>	602.4354885453059
+DF1_attach	9	verified_prior	1.0	2001				<archived-run-path>	1120.09153613768
+DF1_decouple	0	cuda2026	2.0	4001	0.00088500977	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	775.3584194130826
+DF1_decouple	1	cuda2026	2.0	4001	0.00071716309	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	603.7234988816151
+DF1_decouple	2	cuda2026	2.0	4001	0.00048065186	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	735.1873917802113
+DF1_decouple	3	cuda2026	2.0	4001	0.00033950806	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	109.97152972034276
+DF1_decouple	4	cuda2026	2.0	4001	0.00022697449	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	96.00717077975537
+DF1_decouple	5	cuda2026	2.0	4001	0.00019836426	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	222.79468773621775
+DF1_decouple	6	cuda2026	2.0	4001	0.00024414062	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	2653.4952281811643
+DF1_decouple	7	cuda2026	2.0	4001	0.00022888184	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	1166.5783133388832
+DF1_decouple	8	cuda2026	2.0	4001	0.00025939941	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	523.9137964515837
+DF1_decouple	9	cuda2026	2.0	4001	0.00021362305	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	851.5059624190723
+DF1_decouple	10	cuda2026	2.0	4001	0.00019836426	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	2521.495441153066
+DF1_decouple	11	cuda2026	2.0	4001	0.00015258789	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	717.2391543657583
+DF1_decouple	12	cuda2026	2.0	4001	0.00011444092	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	1752.1000258138324
+DF1_decouple	13	cuda2026	2.0	4001	0.00015258789	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	640.2825354639348
+DF1_decouple	14	cuda2026	2.0	4001	0.0001373291	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	752.0940466422895
+DF1_decouple	15	cuda2026	2.0	4001	0.00011444092	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	785.3497894244999
+DF1_decouple	16	cuda2026	2.0	4001	0.0001373291	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	148.29211635088325
+DF1_decouple	17	cuda2026	2.0	4001	7.2479248e-05	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	685.8467795764551
+DF1_decouple	18	cuda2026	2.0	4001	5.7220459e-05	GPU-377470de-1983-1db4-5a7b-c8d04f5157ac	8100	<archived-run-path>	474.17628033252083
+DF1_decouple	19	cuda2026	2.0	4001	2.149865e-05	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	293.56220675989306
+DF1_decouple	20	cuda2026	2.0	4001	0.0	GPU-bb1a6846-67c1-0a30-03e9-38f13d695118	8100	<archived-run-path>	1366.5644098016535
+DF2_attach	0	verified_prior	1.0	2001				<archived-run-path>	369.90897103498077
+DF2_attach	1	verified_prior	1.0	2001				<archived-run-path>	143.21275661582453
+DF2_attach	2	verified_prior	1.0	2001				<archived-run-path>	143.83189782286735
+DF2_attach	3	verified_prior	1.0	2001				<archived-run-path>	289.01616858037414
+DF2_attach	4	verified_prior	1.0	2001				<archived-run-path>	254.28787476728505
+DF2_attach	5	verified_prior	1.0	2001				<archived-run-path>	351.98448391674344
+DF2_attach	6	verified_prior	1.0	2001				<archived-run-path>	177.6986560289903
+DF2_attach	7	verified_prior	1.0	2001				<archived-run-path>	360.6619056004227
+DF2_attach	8	verified_prior	1.0	2001				<archived-run-path>	582.0542061792464
+DF2_attach	9	verified_prior	1.0	2001				<archived-run-path>	454.70367042085167
+DF2_decouple	0	verified_prior	1.0	2001				<archived-run-path>	118.71638429799633
+DF2_decouple	1	verified_prior	1.0	2001				<archived-run-path>	712.562379012242
+DF2_decouple	2	verified_prior	1.0	2001				<archived-run-path>	53.06041398570863
+DF2_decouple	3	verified_prior	1.0	2001				<archived-run-path>	71.72076712543675
+DF2_decouple	4	verified_prior	1.0	2001				<archived-run-path>	21.468650255431246
+DF2_decouple	5	verified_prior	1.0	2001				<archived-run-path>	290.7301526082636
+DF2_decouple	6	verified_prior	1.0	2001				<archived-run-path>	1005.1690739112709
+DF2_decouple	7	verified_prior	1.0	2001				<archived-run-path>	1695.3315608911157
+DF2_decouple	8	verified_prior	1.0	2001				<archived-run-path>	1042.3452130818673
+DF2_decouple	9	verified_prior	1.0	2001				<archived-run-path>	363.49379779675417
+DF2_decouple	10	verified_prior	1.0	2001				<archived-run-path>	1155.3751778595474
+DF2_decouple	11	verified_prior	1.0	2001				<archived-run-path>	581.3982155049083
+DF2_decouple	12	verified_prior	1.0	2001				<archived-run-path>	416.7618332495008
+DF2_decouple	13	verified_prior	1.0	2001				<archived-run-path>	782.4264321592285
+DF2_decouple	14	verified_prior	1.0	2001				<archived-run-path>	751.1149926272803
+DF2_decouple	15	verified_prior	1.0	2001				<archived-run-path>	139.47999225495533
+DF2_decouple	16	verified_prior	1.0	2001				<archived-run-path>	157.9257899343956
+DF2_decouple	17	cuda2026	2.0	4001	8.392334e-05	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	195.4274837852702
+DF2_decouple	18	cuda2026	2.0	4001	6.1035156e-05	GPU-e856734a-f396-77d4-5498-54e8770ecb50	8100	<archived-run-path>	110.9632292681282
+DF2_decouple	19	cuda2026	2.0	4001	1.9073486e-05	GPU-fae2827b-7737-f6bd-91ba-e0f25e806835	8100	<archived-run-path>	108.6124291565184
+DF2_decouple	20	verified_prior	1.0	2001				<archived-run-path>	375.4867295167495
+DF3_attach	0	verified_prior	1.0	2001				<archived-run-path>	126.4933048405015
+DF3_attach	1	verified_prior	1.0	2001				<archived-run-path>	167.67955783971016
+DF3_attach	2	verified_prior	1.0	2001				<archived-run-path>	20.09594911533197
+DF3_attach	3	verified_prior	1.0	2001				<archived-run-path>	6.33675470452132
+DF3_attach	4	verified_prior	1.0	2001				<archived-run-path>	205.93391957529568
+DF3_attach	5	verified_prior	1.0	2001				<archived-run-path>	57.87335863400485
+DF3_attach	6	verified_prior	1.0	2001				<archived-run-path>	251.19121336797576
+DF3_attach	7	verified_prior	1.0	2001				<archived-run-path>	153.34845749173687
+DF3_attach	8	verified_prior	1.0	2001				<archived-run-path>	338.2325588756681
+DF3_attach	9	verified_prior	1.0	2001				<archived-run-path>	176.82169270896495
+DF3_decouple	0	verified_prior	1.0	2001				<archived-run-path>	1072.0830856692687
+DF3_decouple	1	verified_prior	1.0	2001				<archived-run-path>	308.0548634481343
+DF3_decouple	2	verified_prior	1.0	2001				<archived-run-path>	962.9556521086961
+DF3_decouple	3	verified_prior	1.0	2001				<archived-run-path>	545.4720690327993
+DF3_decouple	4	verified_prior	1.0	2001				<archived-run-path>	745.1795133059803
+DF3_decouple	5	verified_prior	1.0	2001				<archived-run-path>	370.1524837836145
+DF3_decouple	6	verified_prior	1.0	2001				<archived-run-path>	1038.194250779606
+DF3_decouple	7	verified_prior	1.0	2001				<archived-run-path>	1595.9693107050612
+DF3_decouple	8	verified_prior	1.0	2001				<archived-run-path>	1607.9064902635052
+DF3_decouple	9	verified_prior	1.0	2001				<archived-run-path>	1243.2259160207914
+DF3_decouple	10	verified_prior	1.0	2001				<archived-run-path>	183.05067738898555
+DF3_decouple	11	verified_prior	1.0	2001				<archived-run-path>	647.5290101035944
+DF3_decouple	12	verified_prior	1.0	2001				<archived-run-path>	433.0604514069453
+DF3_decouple	13	verified_prior	1.0	2001				<archived-run-path>	1290.834736009654
+DF3_decouple	14	verified_prior	1.0	2001				<archived-run-path>	914.2303118518614
+DF3_decouple	15	verified_prior	1.0	2001				<archived-run-path>	927.9602832426783
+DF3_decouple	16	verified_prior	1.0	2001				<archived-run-path>	678.0920734359748
+DF3_decouple	17	verified_prior	1.0	2001				<archived-run-path>	681.398972763235
+DF3_decouple	18	verified_prior	1.0	2001				<archived-run-path>	181.54930682645673
+DF3_decouple	19	verified_prior	1.0	2001				<archived-run-path>	142.2698487857606
+DF3_decouple	20	verified_prior	1.0	2001				<archived-run-path>	20.621641840496604
+

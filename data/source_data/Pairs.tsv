@@ -1,0 +1,9 @@
+pair	primary	control	primary_id	control_id	change	Tanimoto	smaller_MCS_fraction
+MMP01	Ind-Ac	Ind-Me	RA06044	RA16320	N-acetyl to N-methyl on the fused cyclic amine	0.75	1.0
+MMP02	DQ-H	DQ-F	RA07170	RA11538	Aromatic H-to-F substitution	0.6909	1.0
+MMP03	IQ7-Me	IQ7-H	RA03276	RA06177	Lactam N-methyl to NH	0.6842	1.0
+MMP04	IQ6-Me	IQ6-H	RA14948	RA17180	Lactam N-methyl to NH	0.6842	1.0
+MMP05	THIQ-Me	THIQ-H	RA05641	RA19149	Cyclic amine N-methyl to NH	0.6792	1.0
+MMP06	DQ-Me	DQ-H	RA03386	RA07170	Lactam N-methyl to NH	0.6607	1.0
+MMP07	BOx-Me	BOx-H	RA06045	RA08776	Cyclic amine N-methyl to NH	0.6607	1.0
+

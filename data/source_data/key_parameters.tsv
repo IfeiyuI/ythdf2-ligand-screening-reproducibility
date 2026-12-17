@@ -1,0 +1,32 @@
+analysis	parameter	value	source
+Library	scope	493247847 manifest rows; Core 374379374; Rescue 118868473	Library/summary.json
+Library	archive status	117 readable; reports 116 OK and 1 FAIL; one additional expected formal archive missing	Library/archive_inventory.tsv
+Model	fingerprint	Morgan radius 2, 1024 bits	Model/model_protocol.py
+Model	MLP ensemble	5 members; hidden 512/256/128; ReLU; Adam; alpha 0.0001; lr 0.001; batch 1024	Model/model_protocol.py
+Model	MLP selection	100 epochs maximum; validation RMSE; patience 10; min_delta 0.0001; fit-only target standardization	Model/model_protocol.py
+Model	benchmark splits	20261102,20261103,20261104; R random and S scaffold; identity groups held out	Model/SPLIT_MANIFEST.tsv.gz
+Model	forest baselines	100 trees; max_features 0.1; min_samples_leaf 2; 6 CPU jobs	Model/train.py
+Model	gradient boosting	150 iterations; early_stopping False	Model/train.py
+Pairing	similarity	Morgan radius 2, 2048 bits; Tanimoto >=0.65; same nonempty Murcko scaffold; delta heavy atoms <=3; MCS >=80% of smaller partner	Screening/SELECTION_RULES_V3.md
+Family docking	search settings	3 seeds; exhaustiveness 64; maximum 20 poses; RNA-derived structures	supporting information, Supplementary Methods
+MD	force fields	AMBER99SB-ILDN; GAFF2/AM1-BCC; TIP3P; 0.15 M NaCl	supporting information, Supplementary Methods
+MD	schedule	minimization; 100 ps NVT; 100 ps NPT; 100 ns production; 298 K; 2 fs; output every 10 ps	supporting information, Supplementary Methods
+MD	replication	one production trajectory per system	MD/
+MD	pocket criterion	minimum heavy-atom separation <=3.5 A and >=3 monitored residue contacts; contact cutoff 4.5 A	PCA_FEL/plot_pca_fel.py and Supplementary Methods
+MD	Fig3c snapshots_ns	9.84,29.75,49.97,69.99,90.08; identical times across paralogs	supporting information, Supplementary Methods
+ABFE	windows	10 restraint plus 21 decoupling per complex; 21 water windows; Boresch restraints; 1 M standard state	Free_energy/ABFE_round.json
+RBFE	direction and windows	Ind-Me minus Ind-Ac; 23 windows for each of 3 complexes and common water leg; 92 windows total	RBFE.tsv and Supplementary Methods
+Uncertainty	interpretation	95% within-run block-bootstrap intervals; 400 resamples; independent replicate variability not estimated	manuscript, Materials and methods
+S5	layer meaning	retrospective cumulative decomposition of one fixed complete substructure query	Structural_breakdown.tsv and replay.py
+S9	collection distinction	a: earlier 4172-parent multistate subset, A6 182544 variants and A7 8151 states; b: final 13 parents, 117 poses	Screening/S8_A7_energy_enrichment.csv and Screening/S8_local_relaxation_RNA.csv
+ABFE	Revised overlap review	Round half up to two decimals, then require minimum >=0.03 and maximum half shift <=4.184 kJ/mol	ABFE.tsv
+Identity	Ind-Ac template	22 heavy atoms mapped for 175 poses, neutral C15H13N5O2, fixed-coordinate GNINA 1.3.2 rescore	GNINA/input_check.tsv
+GNINA	Fig. S7	2269 poses from 117 searches, 61 changes to top pose	GNINA/S7_selection.csv
+MD	Concurrent contacts	Three cage tryptophans and Asp422-equivalent residue, 4.5 A each in same frame	MD/four_site_contacts.tsv
+Matched pairs	scaffold and MCS	Isomeric scaffold SMILES, elements and bond orders, ringMatchesRingOnly and completeRingsOnly enabled, 2 s timeout per MCS	Screening/SELECTION_RULES_V3.md and project panel_chemistry_screen.py
+Separate multistate panel	median best per state	24640 parents, 24635 valid, 4172 retained at <= -10 kcal/mol, 8151 states x 3 poses	Screening/S5_A7_gate.csv and Screening/gnina_pose_scores_24453.tsv.gz
+Simulations	chemical form	Ind-Ac and Ind-Me used neutral forms. Four earlier states per indoline were anionic.	Identity/ and Screening/Final13_early_states.tsv
+Fig. S2c	1 mM HTRF	5 at <=50% residual signal and 17 at >90%. Median across 6 searches per compound on 7YXE.	Model/S2c_HTRF_compounds.tsv and Model/S2c_HTRF_searches.tsv
+Fig. 5d	RBFE	4 x 23 windows and 4 x 22 adjacent comparisons, with a shared water phase	Free_energy/RBFE_round.json, RBFE_windows.tsv and RBFE_adjacent.tsv
+
+

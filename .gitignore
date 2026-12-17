@@ -1,0 +1,35 @@
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.kdbx
+
+# Local tooling and generated caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log.tmp
+
+# Large simulation and screening data
+*.xtc
+*.trr
+*.dcd
+*.nc
+*.mdcrd
+*.rst7
+*.prmtop
+*.inpcrd
+*.pdbqt
+*.tar
+*.tar.gz

@@ -1,0 +1,15 @@
+name	parent_id	state_id	roles	SMILES	tier	QV2_kcal_mol	efficiency	RNA_poses	MD_100ns	ABFE	RBFE
+Ind-Ac	RA06044	ZINCmi00000lY14q	MMP01 primary	CC(=O)N1CCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	A_both	-10.1	0.45909090909090905	175	DF1/2/3	DF1/2/3	DF1/2/3
+DQ-H	RA07170	ZINCms00000mxRXw	MMP02 primary | MMP06 control	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4)ncnc12	A_both	-10.0	0.45454545454545453	178	none	none	none
+IQ7-Me	RA03276	ZINCnq00000D7Awg	MMP03 primary	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)N(C)CC4)ncnc12	A_both	-10.4	0.45217391304347826	172	none	none	none
+IQ6-Me	RA14948	ZINCnq00000s9X0l	MMP04 primary	Cc1[nH]nc2c(Nc3ccc4c(c3)CCN(C)C4=O)ncnc12	B_strong	-10.0	0.43478260869565216	172	none	none	none
+THIQ-Me	RA05641	ZINCmt000005wIoC	MMP05 primary	Cc1[nH]nc2c(Nc3ccc4c(c3)CN(C)CC4)ncnc12	A_both	-10.1	0.45909090909090905	173	DF1/2/3	none	none
+DQ-Me	RA03386	ZINCnt000006ngUq	MMP06 primary	Cc1[nH]nc2c(Nc3ccc4c(c3)CCC(=O)N4C)ncnc12	A_both	-10.4	0.45217391304347826	172	none	none	none
+BOx-Me	RA06045	ZINCmi000001nK5x	MMP07 primary	CN1CCOCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	A_both	-10.1	0.45909090909090905	176	none	none	none
+Ind-Me	RA16320	ZINCkj000005hpJt	MMP01 control	CN1CCc2cc(-c3[nH]nc4c(=O)[nH]cnc34)ccc21	C_efficient	-9.9	0.495	174	DF2	none	DF1/2/3
+THIQ-H	RA19149	ZINClq000004ZOMX	MMP05 control	Cc1[nH]nc2c(Nc3ccc4c(c3)CNCC4)ncnc12	C_efficient	-9.8	0.4666666666666667	176	DF2	none	none
+DQ-F	RA11538	ZINCnu00000rgPvX	MMP02 control	Cc1[nH]nc2c(Nc3cc(F)c4c(c3)CCC(=O)N4)ncnc12	B_strong	-10.2	0.4434782608695652	175	none	none	none
+IQ7-H	RA06177	ZINCmm00000wElvM	MMP03 control	Cc1[nH]nc2c(Nc3ccc4c(c3)C(=O)NCC4)ncnc12	A_both	-10.1	0.45909090909090905	178	none	none	none
+IQ6-H	RA17180	ZINCmm00000wGAFR	MMP04 control	Cc1[nH]nc2c(Nc3ccc4c(c3)CCNC4=O)ncnc12	C_efficient	-9.9	0.45	175	none	none	none
+BOx-H	RA08776	ZINCli000007JRHG	MMP07 control	O=c1[nH]cnc2c(-c3ccc4c(c3)COCCN4)[nH]nc12	A_both	-10.0	0.47619047619047616	173	none	none	none
+

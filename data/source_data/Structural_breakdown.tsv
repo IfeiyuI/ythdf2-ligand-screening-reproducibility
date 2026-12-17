@@ -1,0 +1,9 @@
+step	feature	cumulative_criterion	parents	pairs	parent_retention_pct	pair_retention_pct
+0	baseline	Eligible parents or matched pairs	24617	4054		
+1	fused_5_6	Aromatic fused five- and six-membered rings	5949	1129	24.166	27.849
+2	at_least_3_N	At least three ring nitrogens	3233	431	54.345	38.175
+3	C5N4	Five carbons and four nitrogens	883	133	27.312	30.858
+4	two_N_each	Two nonjunction N atoms in each ring	320	36	36.24	27.068
+5	NN_and_NCN	Adjacent N in the five-membered ring and N-C-N in the six-membered ring	176	23	55.0	63.889
+6	exact_motif	Exact ring orientation and N-H site, using the archived I82 motif assignment	54	7	30.682	30.435
+

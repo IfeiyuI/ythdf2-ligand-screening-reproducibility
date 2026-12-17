@@ -1,0 +1,436 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.2 master:f23dd2b   Built Jul  8 2025.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: <archived-run-path>
+## Name gauss(o=0,_w=0.5,_c=8) gauss(o=3,_w=2,_c=8) repulsion(o=0,_c=8) hydrophobic(g=0.5,_b=1.5,_c=8) non_dir_h_bond(g=-0.7,_b=0,_c=8) num_tors_div
+Affinity: -9.18819 (kcal/mol)
+CNNscore: 0.79601 
+CNNaffinity: 6.00676
+CNNvariance: 0.23582
+Intramolecular energy: -0.19835
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127 102.90369 1188.41223 3.13475 23.89346 2.94959 0.00000
+Affinity: -8.56732 (kcal/mol)
+CNNscore: 0.70747 
+CNNaffinity: 5.88872
+CNNvariance: 0.21805
+Intramolecular energy: -0.27824
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R02 97.29713 1163.48547 3.92117 24.14264 3.49922 0.00000
+Affinity: -7.51623 (kcal/mol)
+CNNscore: 0.24202 
+CNNaffinity: 4.96050
+CNNvariance: 0.35784
+Intramolecular energy: -0.21659
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R03 113.25621 1124.72510 4.96234 23.40254 2.51214 0.00000
+Affinity: -6.47263 (kcal/mol)
+CNNscore: 0.14592 
+CNNaffinity: 3.13482
+CNNvariance: 1.62750
+Intramolecular energy: -0.26248
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R04 64.14040 820.60297 1.76832 15.72361 2.16592 0.00000
+Affinity: -6.46653 (kcal/mol)
+CNNscore: 0.13697 
+CNNaffinity: 3.21258
+CNNvariance: 1.21281
+Intramolecular energy: -0.28518
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R05 59.69386 831.14661 0.66259 13.96546 0.85507 0.00000
+Affinity: -6.37908 (kcal/mol)
+CNNscore: 0.09127 
+CNNaffinity: 3.52573
+CNNvariance: 0.70768
+Intramolecular energy: -0.28169
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R06 50.54479 777.99402 0.89609 19.51609 1.72078 0.00000
+Affinity: -6.54924 (kcal/mol)
+CNNscore: 0.06873 
+CNNaffinity: 4.57459
+CNNvariance: 0.26369
+Intramolecular energy: -0.28865
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R07 95.07927 1119.60767 5.97404 46.22657 2.00000 0.00000
+Affinity: -6.18801 (kcal/mol)
+CNNscore: 0.07482 
+CNNaffinity: 3.45859
+CNNvariance: 0.56357
+Intramolecular energy: -0.28147
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R08 43.81413 732.74988 2.33409 16.08070 4.44321 0.00000
+Affinity: -6.18930 (kcal/mol)
+CNNscore: 0.13486 
+CNNaffinity: 3.66869
+CNNvariance: 0.77780
+Intramolecular energy: -0.28209
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R09 66.39503 879.83716 1.62679 14.21989 0.88629 0.00000
+Affinity: -6.23818 (kcal/mol)
+CNNscore: 0.11072 
+CNNaffinity: 4.41223
+CNNvariance: 0.12027
+Intramolecular energy: -0.02997
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R10 57.79874 896.65668 1.29059 20.92598 0.46615 0.00000
+Affinity: -5.98080 (kcal/mol)
+CNNscore: 0.07434 
+CNNaffinity: 3.88894
+CNNvariance: 0.46509
+Intramolecular energy: -0.28083
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R11 59.28126 837.59216 1.86652 22.73273 1.14689 0.00000
+Affinity: -6.02320 (kcal/mol)
+CNNscore: 0.12240 
+CNNaffinity: 3.77193
+CNNvariance: 0.86207
+Intramolecular energy: -0.26438
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R12 44.90835 841.56555 0.51564 17.43715 0.44289 0.00000
+Affinity: -5.88065 (kcal/mol)
+CNNscore: 0.08653 
+CNNaffinity: 3.76245
+CNNvariance: 0.61748
+Intramolecular energy: -0.27550
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R13 42.20547 744.32953 0.69540 22.92762 1.13254 0.00000
+Affinity: -5.98755 (kcal/mol)
+CNNscore: 0.09197 
+CNNaffinity: 3.73951
+CNNvariance: 0.73397
+Intramolecular energy: -0.04500
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R14 46.03518 797.05560 1.28157 7.85642 2.36857 0.00000
+Affinity: -5.92805 (kcal/mol)
+CNNscore: 0.07844 
+CNNaffinity: 3.24309
+CNNvariance: 0.84852
+Intramolecular energy: -0.06307
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R15 51.11673 740.54169 0.92355 15.04972 1.50810 0.00000
+Affinity: -5.67415 (kcal/mol)
+CNNscore: 0.08150 
+CNNaffinity: 3.37284
+CNNvariance: 0.57281
+Intramolecular energy: -0.26057
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R16 44.29873 733.97052 0.59253 10.79884 1.30154 0.00000
+Affinity: -5.69902 (kcal/mol)
+CNNscore: 0.13008 
+CNNaffinity: 3.88088
+CNNvariance: 0.31080
+Intramolecular energy: -0.21186
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R17 43.83458 729.02423 1.07719 10.95660 2.10168 0.00000
+Affinity: -5.52570 (kcal/mol)
+CNNscore: 0.14424 
+CNNaffinity: 3.65472
+CNNvariance: 0.67748
+Intramolecular energy: -0.27287
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R18 39.12133 750.15637 0.73303 12.09929 1.32890 0.00000
+Affinity: -5.56874 (kcal/mol)
+CNNscore: 0.11989 
+CNNaffinity: 3.81003
+CNNvariance: 0.57712
+Intramolecular energy: -0.25454
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R19 40.48135 686.55945 0.81662 26.80493 1.12392 0.00000
+Affinity: -5.70644 (kcal/mol)
+CNNscore: 0.13958 
+CNNaffinity: 3.52600
+CNNvariance: 0.88027
+Intramolecular energy: -0.07695
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261127__R20 45.63356 869.86517 0.44328 8.66538 0.00000 0.00000
+Affinity: -9.18002 (kcal/mol)
+CNNscore: 0.80008 
+CNNaffinity: 6.02134
+CNNvariance: 0.22807
+Intramolecular energy: -0.20043
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128 103.05826 1187.20801 3.14615 23.92024 2.95078 0.00000
+Affinity: -8.58166 (kcal/mol)
+CNNscore: 0.69132 
+CNNaffinity: 5.84625
+CNNvariance: 0.20994
+Intramolecular energy: -0.27891
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R02 97.82034 1161.97400 4.03164 24.09169 3.66770 0.00000
+Affinity: -7.53774 (kcal/mol)
+CNNscore: 0.24747 
+CNNaffinity: 4.98915
+CNNvariance: 0.34922
+Intramolecular energy: -0.20971
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R03 114.14117 1129.60962 5.02500 23.54428 2.53554 0.00000
+Affinity: -6.45638 (kcal/mol)
+CNNscore: 0.13574 
+CNNaffinity: 3.21014
+CNNvariance: 1.21089
+Intramolecular energy: -0.28149
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R04 58.74091 831.53809 0.68108 13.95954 0.91788 0.00000
+Affinity: -6.44836 (kcal/mol)
+CNNscore: 0.14691 
+CNNaffinity: 3.16148
+CNNvariance: 1.56140
+Intramolecular energy: -0.25595
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R05 63.64923 820.41779 1.77464 15.29236 2.18834 0.00000
+Affinity: -6.38366 (kcal/mol)
+CNNscore: 0.09125 
+CNNaffinity: 3.52267
+CNNvariance: 0.71158
+Intramolecular energy: -0.28171
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R06 50.63363 778.60889 0.89935 19.51810 1.72282 0.00000
+Affinity: -6.25542 (kcal/mol)
+CNNscore: 0.18097 
+CNNaffinity: 3.62487
+CNNvariance: 1.03139
+Intramolecular energy: -0.27651
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R07 55.50220 911.33344 0.99231 13.41302 0.52936 0.00000
+Affinity: -6.58655 (kcal/mol)
+CNNscore: 0.06952 
+CNNaffinity: 4.60164
+CNNvariance: 0.25684
+Intramolecular energy: -0.28843
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R08 95.28347 1118.49231 5.92509 46.13702 2.00000 0.00000
+Affinity: -6.23845 (kcal/mol)
+CNNscore: 0.07456 
+CNNaffinity: 3.41923
+CNNvariance: 0.62159
+Intramolecular energy: -0.28163
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R09 45.61149 737.72491 2.43123 16.31557 4.50649 0.00000
+Affinity: -6.12735 (kcal/mol)
+CNNscore: 0.13169 
+CNNaffinity: 3.56849
+CNNvariance: 0.69800
+Intramolecular energy: -0.25589
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R10 58.32114 792.76526 2.32644 15.89947 2.92839 0.00000
+Affinity: -6.07391 (kcal/mol)
+CNNscore: 0.12809 
+CNNaffinity: 3.58425
+CNNvariance: 0.71207
+Intramolecular energy: -0.23880
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R11 54.70652 817.91760 0.67688 13.29515 0.62629 0.00000
+Affinity: -6.23623 (kcal/mol)
+CNNscore: 0.11067 
+CNNaffinity: 4.40544
+CNNvariance: 0.12435
+Intramolecular energy: -0.02891
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R12 57.63973 897.22498 1.31845 20.92752 0.50705 0.00000
+Affinity: -5.87355 (kcal/mol)
+CNNscore: 0.08802 
+CNNaffinity: 3.76115
+CNNvariance: 0.62713
+Intramolecular energy: -0.27551
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R13 42.06120 743.28424 0.70394 22.86961 1.15333 0.00000
+Affinity: -6.15053 (kcal/mol)
+CNNscore: 0.12540 
+CNNaffinity: 3.79617
+CNNvariance: 0.85092
+Intramolecular energy: -0.26723
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R14 48.85206 842.38464 0.66123 18.46091 0.57339 0.00000
+Affinity: -6.02587 (kcal/mol)
+CNNscore: 0.08723 
+CNNaffinity: 3.70499
+CNNvariance: 0.77153
+Intramolecular energy: -0.03387
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R15 47.00678 801.00604 1.37599 7.58276 2.49549 0.00000
+Affinity: -5.93749 (kcal/mol)
+CNNscore: 0.06352 
+CNNaffinity: 3.67023
+CNNvariance: 0.31931
+Intramolecular energy: -0.18100
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R16 40.35459 767.86652 1.91781 8.44043 3.75380 0.00000
+Affinity: -5.80616 (kcal/mol)
+CNNscore: 0.13264 
+CNNaffinity: 4.00050
+CNNvariance: 0.50397
+Intramolecular energy: -0.21748
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R17 66.04465 828.62817 1.44130 20.94222 0.00000 0.00000
+Affinity: -5.90382 (kcal/mol)
+CNNscore: 0.07084 
+CNNaffinity: 3.28347
+CNNvariance: 0.78110
+Intramolecular energy: -0.04896
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R18 52.53477 745.18787 1.16056 14.89078 1.68627 0.00000
+Affinity: -5.69137 (kcal/mol)
+CNNscore: 0.12680 
+CNNaffinity: 3.88047
+CNNvariance: 0.31866
+Intramolecular energy: -0.25841
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R19 43.29396 734.80768 0.80556 10.09515 1.73277 0.00000
+Affinity: -5.60473 (kcal/mol)
+CNNscore: 0.11152 
+CNNaffinity: 3.77803
+CNNvariance: 0.53542
+Intramolecular energy: -0.24442
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261128__R20 39.62907 682.31433 0.77580 26.51899 1.23633 0.00000
+Affinity: -9.18674 (kcal/mol)
+CNNscore: 0.79428 
+CNNaffinity: 6.02136
+CNNvariance: 0.22837
+Intramolecular energy: -0.20467
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129 102.89669 1191.92529 3.12936 24.25083 2.88753 0.00000
+Affinity: -8.59288 (kcal/mol)
+CNNscore: 0.69961 
+CNNaffinity: 5.85783
+CNNvariance: 0.21148
+Intramolecular energy: -0.27841
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R02 98.13643 1168.55493 4.07785 24.07259 3.67826 0.00000
+Affinity: -7.45496 (kcal/mol)
+CNNscore: 0.22935 
+CNNaffinity: 4.93645
+CNNvariance: 0.36872
+Intramolecular energy: -0.22572
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R03 111.41586 1124.40112 4.92932 23.49561 2.46325 0.00000
+Affinity: -7.52936 (kcal/mol)
+CNNscore: 0.26014 
+CNNaffinity: 5.38425
+CNNvariance: 0.10990
+Intramolecular energy: -0.16759
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R04 119.25814 1175.21045 5.71582 26.18568 2.64024 0.00000
+Affinity: -6.46401 (kcal/mol)
+CNNscore: 0.14508 
+CNNaffinity: 3.14421
+CNNvariance: 1.60559
+Intramolecular energy: -0.25779
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R05 63.95544 818.46155 1.79335 15.54719 2.22672 0.00000
+Affinity: -6.44994 (kcal/mol)
+CNNscore: 0.13607 
+CNNaffinity: 3.20904
+CNNvariance: 1.21270
+Intramolecular energy: -0.28148
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R06 58.78240 830.00464 0.70138 13.96059 0.94619 0.00000
+Affinity: -6.37253 (kcal/mol)
+CNNscore: 0.09155 
+CNNaffinity: 3.52846
+CNNvariance: 0.70405
+Intramolecular energy: -0.28167
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R07 50.41701 776.58032 0.88784 19.49831 1.71839 0.00000
+Affinity: -6.58376 (kcal/mol)
+CNNscore: 0.06949 
+CNNaffinity: 4.59996
+CNNvariance: 0.25653
+Intramolecular energy: -0.28843
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R08 95.29422 1117.93323 5.92690 46.16715 2.00000 0.00000
+Affinity: -6.23136 (kcal/mol)
+CNNscore: 0.18611 
+CNNaffinity: 3.61438
+CNNvariance: 1.03859
+Intramolecular energy: -0.26605
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R09 53.31045 897.16632 0.68415 12.31650 0.36777 0.00000
+Affinity: -6.17729 (kcal/mol)
+CNNscore: 0.07496 
+CNNaffinity: 3.46758
+CNNvariance: 0.54903
+Intramolecular energy: -0.28142
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R10 43.30727 731.63501 2.30637 16.00105 4.42947 0.00000
+Affinity: -6.01452 (kcal/mol)
+CNNscore: 0.07630 
+CNNaffinity: 3.89739
+CNNvariance: 0.47660
+Intramolecular energy: -0.28093
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R11 58.89863 843.20282 1.76910 22.63740 1.04794 0.00000
+Affinity: -6.06387 (kcal/mol)
+CNNscore: 0.12955 
+CNNaffinity: 3.57450
+CNNvariance: 0.68199
+Intramolecular energy: -0.24332
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R12 53.60123 813.34540 0.55327 13.39088 0.53274 0.00000
+Affinity: -5.97053 (kcal/mol)
+CNNscore: 0.10831 
+CNNaffinity: 3.75227
+CNNvariance: 0.88280
+Intramolecular energy: -0.28094
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R13 53.79309 838.15375 1.56947 8.84359 1.86018 0.00000
+Affinity: -6.14024 (kcal/mol)
+CNNscore: 0.10844 
+CNNaffinity: 4.40126
+CNNvariance: 0.13118
+Intramolecular energy: -0.02491
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R14 57.44409 892.79535 1.50279 20.62590 0.66650 0.00000
+Affinity: -5.87430 (kcal/mol)
+CNNscore: 0.08867 
+CNNaffinity: 3.76276
+CNNvariance: 0.61886
+Intramolecular energy: -0.27619
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R15 41.76416 743.34631 0.66459 22.82442 1.11855 0.00000
+Affinity: -6.10603 (kcal/mol)
+CNNscore: 0.12399 
+CNNaffinity: 3.75736
+CNNvariance: 0.94254
+Intramolecular energy: -0.27338
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R16 47.02247 838.11853 0.55978 18.01811 0.52280 0.00000
+Affinity: -6.01035 (kcal/mol)
+CNNscore: 0.13863 
+CNNaffinity: 3.50634
+CNNvariance: 0.76359
+Intramolecular energy: -0.08168
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R17 55.92878 794.22632 0.75996 12.97087 0.78386 0.00000
+Affinity: -5.99168 (kcal/mol)
+CNNscore: 0.08747 
+CNNaffinity: 3.73759
+CNNvariance: 0.77440
+Intramolecular energy: -0.05149
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R18 47.93522 803.34503 1.53191 8.11474 2.54840 0.00000
+Affinity: -5.82982 (kcal/mol)
+CNNscore: 0.06831 
+CNNaffinity: 3.32199
+CNNvariance: 0.58348
+Intramolecular energy: -0.24515
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R19 46.35834 728.32501 0.60234 11.06521 1.50496 0.00000
+Affinity: -5.68136 (kcal/mol)
+CNNscore: 0.13215 
+CNNaffinity: 3.84037
+CNNvariance: 0.37053
+Intramolecular energy: -0.22749
+Term values, before weighting:
+## RA06044__DF3_RNA__S20261129__R20 44.48614 739.22717 0.96024 10.50070 1.80078 0.00000
+
